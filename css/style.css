@@ -1,0 +1,20 @@
+body {
+    background-color: #151937;
+    color: white;
+}
+
+.text-gardient{
+    background: linear-gradient(to right, red ,blue);
+    background-clip: text;
+    -webkit-background-clip:text;
+
+    color:transparent;
+    -webkit-text-fill-color: transparent;
+}
+
+.button-gardient{
+    background: linear-gradient(to right, red, blue);
+    padding: 1rem 3rem;
+    border-radius: 25px;
+    cursor: pointer;
+}
